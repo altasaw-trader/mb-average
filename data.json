@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T07:20:03+00:00",
+  "updated_utc": "2026-12-29T08:23:37+00:00",
   "source": "Yahoo Finance via yfinance (unofficial)",
   "basis": "3y rolling daily, completed candles, 0.00001 non-JPY / 0.001 JPY point",
   "pairs": {
@@ -38,24 +38,18 @@
           "points": 1550
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "AUDCHF": {
-      "average": 2561.4,
-      "suggested": 1280.7,
+      "average": 2342.0,
+      "suggested": 1171.0,
       "top5": [
         {
           "date": "2025-04-04",
           "high": 0.54386,
           "low": 0.514,
           "points": 2986
-        },
-        {
-          "date": "2023-12-25",
-          "high": 0.58752,
-          "low": 0.55791,
-          "points": 2961
         },
         {
           "date": "2024-12-25",
@@ -74,9 +68,15 @@
           "high": 0.55701,
           "low": 0.53801,
           "points": 1899
+        },
+        {
+          "date": "2025-04-10",
+          "high": 0.53104,
+          "low": 0.5124,
+          "points": 1864
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "AUDJPY": {
@@ -114,12 +114,12 @@
           "points": 3387
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "AUDNZD": {
-      "average": 4015.6,
-      "suggested": 2007.8,
+      "average": 3994.2,
+      "suggested": 1997.1,
       "top5": [
         {
           "date": "2024-10-04",
@@ -146,18 +146,18 @@
           "points": 2081
         },
         {
-          "date": "2023-12-25",
-          "high": 1.08511,
-          "low": 1.06685,
-          "points": 1826
+          "date": "2024-01-04",
+          "high": 1.07877,
+          "low": 1.06158,
+          "points": 1719
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "AUDUSD": {
-      "average": 2758.2,
-      "suggested": 1379.1,
+      "average": 2427.0,
+      "suggested": 1213.5,
       "top5": [
         {
           "date": "2024-12-25",
@@ -172,12 +172,6 @@
           "points": 3167
         },
         {
-          "date": "2023-12-25",
-          "high": 0.70923,
-          "low": 0.67792,
-          "points": 3131
-        },
-        {
           "date": "2026-03-03",
           "high": 0.71225,
           "low": 0.69455,
@@ -188,9 +182,15 @@
           "high": 0.61141,
           "low": 0.59591,
           "points": 1550
+        },
+        {
+          "date": "2026-03-23",
+          "high": 0.7059,
+          "low": 0.69115,
+          "points": 1475
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "CADCHF": {
@@ -228,7 +228,7 @@
           "points": 1328
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "CADJPY": {
@@ -266,19 +266,13 @@
           "points": 3443
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "CHFJPY": {
-      "average": 5550.2,
-      "suggested": 2775.1,
+      "average": 4982.2,
+      "suggested": 2491.1,
       "top5": [
-        {
-          "date": "2023-12-25",
-          "high": 166.83955,
-          "low": 159.46803,
-          "points": 7372
-        },
         {
           "date": "2024-01-01",
           "high": 168.03,
@@ -302,9 +296,15 @@
           "high": 175.16299,
           "low": 170.571,
           "points": 4592
+        },
+        {
+          "date": "2026-07-30",
+          "high": 200.69838,
+          "low": 196.16602,
+          "points": 4532
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURAUD": {
@@ -342,7 +342,7 @@
           "points": 3700
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURCAD": {
@@ -380,19 +380,13 @@
           "points": 2284
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURCHF": {
-      "average": 2899.0,
-      "suggested": 1449.5,
+      "average": 1943.6,
+      "suggested": 971.8,
       "top5": [
-        {
-          "date": "2023-12-25",
-          "high": 0.9659,
-          "low": 0.90297,
-          "points": 6293
-        },
         {
           "date": "2024-01-01",
           "high": 0.9601,
@@ -416,26 +410,26 @@
           "high": 0.94771,
           "low": 0.93235,
           "points": 1536
+        },
+        {
+          "date": "2025-04-10",
+          "high": 0.94087,
+          "low": 0.92571,
+          "points": 1516
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURGBP": {
-      "average": 2073.2,
-      "suggested": 1036.6,
+      "average": 1975.6,
+      "suggested": 987.8,
       "top5": [
         {
           "date": "2024-12-25",
           "high": 0.8576,
           "low": 0.8035,
           "points": 5410
-        },
-        {
-          "date": "2023-12-25",
-          "high": 0.8676,
-          "low": 0.85302,
-          "points": 1458
         },
         {
           "date": "2025-04-10",
@@ -454,21 +448,21 @@
           "high": 0.84464,
           "low": 0.8341,
           "points": 1054
+        },
+        {
+          "date": "2025-04-14",
+          "high": 0.86924,
+          "low": 0.85954,
+          "points": 970
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURJPY": {
-      "average": 6151.0,
-      "suggested": 3075.5,
+      "average": 5061.6,
+      "suggested": 2530.8,
       "top5": [
-        {
-          "date": "2023-12-25",
-          "high": 157.66701,
-          "low": 147.79059,
-          "points": 9876
-        },
         {
           "date": "2024-04-29",
           "high": 171.35201,
@@ -492,9 +486,15 @@
           "high": 159.19099,
           "low": 154.435,
           "points": 4756
+        },
+        {
+          "date": "2024-09-27",
+          "high": 163.45599,
+          "low": 159.02699,
+          "points": 4429
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURNZD": {
@@ -532,7 +532,7 @@
           "points": 3336
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "EURUSD": {
@@ -570,7 +570,7 @@
           "points": 1883
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPAUD": {
@@ -608,7 +608,7 @@
           "points": 3914
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPCAD": {
@@ -646,7 +646,7 @@
           "points": 2510
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPCHF": {
@@ -684,7 +684,7 @@
           "points": 2063
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPJPY": {
@@ -722,7 +722,7 @@
           "points": 5024
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPNZD": {
@@ -760,7 +760,7 @@
           "points": 4033
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "GBPUSD": {
@@ -798,19 +798,13 @@
           "points": 2072
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "NZDCAD": {
-      "average": 2751.0,
-      "suggested": 1375.5,
+      "average": 1988.8,
+      "suggested": 994.4,
       "top5": [
-        {
-          "date": "2023-12-25",
-          "high": 0.8396,
-          "low": 0.78816,
-          "points": 5144
-        },
         {
           "date": "2024-12-25",
           "high": 0.8143,
@@ -834,26 +828,26 @@
           "high": 0.80595,
           "low": 0.7923,
           "points": 1365
+        },
+        {
+          "date": "2026-10-28",
+          "high": 0.7984,
+          "low": 0.78507,
+          "points": 1333
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "NZDCHF": {
-      "average": 1745.2,
-      "suggested": 872.6,
+      "average": 1664.0,
+      "suggested": 832.0,
       "top5": [
         {
           "date": "2025-04-04",
           "high": 0.49744,
           "low": 0.47643,
           "points": 2101
-        },
-        {
-          "date": "2023-12-25",
-          "high": 0.55419,
-          "low": 0.53542,
-          "points": 1877
         },
         {
           "date": "2025-04-07",
@@ -872,9 +866,15 @@
           "high": 0.50986,
           "low": 0.4946,
           "points": 1526
+        },
+        {
+          "date": "2025-04-10",
+          "high": 0.48814,
+          "low": 0.47343,
+          "points": 1471
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "NZDJPY": {
@@ -912,19 +912,13 @@
           "points": 3004
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "NZDUSD": {
-      "average": 2216.6,
-      "suggested": 1108.3,
+      "average": 1686.0,
+      "suggested": 843.0,
       "top5": [
-        {
-          "date": "2023-12-25",
-          "high": 0.6655,
-          "low": 0.6267,
-          "points": 3880
-        },
         {
           "date": "2024-12-25",
           "high": 0.58878,
@@ -948,9 +942,15 @@
           "high": 0.57523,
           "low": 0.56295,
           "points": 1228
+        },
+        {
+          "date": "2025-04-07",
+          "high": 0.56449,
+          "low": 0.55222,
+          "points": 1227
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "USDCAD": {
@@ -988,7 +988,7 @@
           "points": 1960
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "USDCHF": {
@@ -1026,7 +1026,7 @@
           "points": 1554
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     },
     "USDJPY": {
@@ -1064,7 +1064,7 @@
           "points": 4258
         }
       ],
-      "count": 780,
+      "count": 776,
       "status": "ok"
     }
   }
